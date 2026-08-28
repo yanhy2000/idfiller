@@ -1,0 +1,23 @@
+{
+  "idfiller.config.title": "IDFiller 设置",
+  "idfiller.config.category.general": "通用",
+  "idfiller.config.category.keys": "按键",
+  "idfiller.config.stateOnlyChanged": "仅填充变更状态",
+  "idfiller.config.stateOnlyChanged.tooltip": "只填充与该方块默认状态不同的属性。",
+  "idfiller.config.stateWithBrackets": "状态带方括号",
+  "idfiller.config.stateWithBrackets.tooltip": "填充 [facing=north]（带括号）或 facing=north（不带括号）。",
+  "idfiller.config.copyToClipboard": "填充时同时复制到剪贴板",
+  "idfiller.config.playSoundOnMiss": "无可填充内容时播放提示音",
+  "idfiller.config.enableChatDraft": "保留未发送的聊天草稿",
+  "idfiller.config.enableChatDraft.tooltip": "与最新版原版一致：关闭聊天框时保留未发送的文字，重新打开以灰色斜体显示；退格键清空，输入内容或按 → 键接受并正常编辑。",
+  "idfiller.config.key.fillId": "填充 ID 按键",
+  "idfiller.config.key.fillState": "填充状态按键",
+  "idfiller.config.key.hint": "点击按钮后按下组合键。必须包含 Ctrl 或 Alt，请避开 Ctrl+A/C/V/X（原版聊天占用）。",
+  "idfiller.config.key.invalid": "无效组合：必须包含 Ctrl 或 Alt",
+  "idfiller.config.key.conflict": "与原版聊天快捷键冲突",
+  "idfiller.capture.title": "请为「%s」按下组合键",
+  "idfiller.capture.hint": "按住 Ctrl / Alt 并按一个键，Esc 取消。",
+  "idfiller.capture.invalid": "组合必须包含 Ctrl 或 Alt！",
+  "idfiller.capture.mouse": "仅支持键盘按键。",
+  "idfiller.cmd.open_config": "正在打开 IDFiller 设置…"
+}

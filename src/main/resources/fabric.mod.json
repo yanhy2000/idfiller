@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "idfiller",
+  "version": "${version}",
+  "name": "IDFiller",
+  "description": "Client-side mod: quickly fill the chat/command input with the ID or block state of the block/entity you are looking at.",
+  "authors": [
+    "yanhy"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/idfiller/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "top.yanhy.idfiller.client.IDFillerDataGenerator"
+    ],
+    "client": [
+      "top.yanhy.idfiller.client.IDFillerClient"
+    ],
+    "main": [
+      "top.yanhy.idfiller.IDFiller"
+    ],
+    "modmenu": [
+      "top.yanhy.idfiller.client.IDFillerModMenu"
+    ]
+  },
+  "mixins": [
+    "idfiller.mixins.json",
+    {
+      "config": "idfiller.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "cloth-config": ">=11.0.0"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

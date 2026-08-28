@@ -1,0 +1,23 @@
+{
+  "idfiller.config.title": "IDFiller Settings",
+  "idfiller.config.category.general": "General",
+  "idfiller.config.category.keys": "Key Bindings",
+  "idfiller.config.stateOnlyChanged": "Fill changed states only",
+  "idfiller.config.stateOnlyChanged.tooltip": "Only include block state properties that differ from the block's default state.",
+  "idfiller.config.stateWithBrackets": "Wrap state in brackets",
+  "idfiller.config.stateWithBrackets.tooltip": "Fill [facing=north] with brackets, or facing=north without.",
+  "idfiller.config.copyToClipboard": "Copy to clipboard when filling",
+  "idfiller.config.playSoundOnMiss": "Play sound when nothing to fill",
+  "idfiller.config.enableChatDraft": "Keep unsent chat draft",
+  "idfiller.config.enableChatDraft.tooltip": "Like the newest Minecraft versions: unsent chat text is kept when the chat is closed, shown in gray italic on reopen. Backspace clears it; typing or pressing → accepts it.",
+  "idfiller.config.key.fillId": "Fill ID key",
+  "idfiller.config.key.fillState": "Fill state key",
+  "idfiller.config.key.hint": "Click a button, then press a key combo. Ctrl or Alt is required. Avoid Ctrl+A/C/V/X (used by vanilla chat).",
+  "idfiller.config.key.invalid": "Invalid combo: must contain Ctrl or Alt",
+  "idfiller.config.key.conflict": "Conflicts with a vanilla chat shortcut",
+  "idfiller.capture.title": "Press a key for: %s",
+  "idfiller.capture.hint": "Hold Ctrl / Alt and press a key. Esc to cancel.",
+  "idfiller.capture.invalid": "The combo must contain Ctrl or Alt!",
+  "idfiller.capture.mouse": "Keyboard keys only.",
+  "idfiller.cmd.open_config": "Opening IDFiller settings..."
+}
