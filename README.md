@@ -4,6 +4,10 @@
 
 Minecraft 1.20.1 / Fabric 仅客户端模组。准星指向方块或实体时，在聊天框内通过快捷键一键填入其完整 ID 与方块状态，可直接用于 `/setblock`、`/fill` 等命令，免去 F3+I 复制后手动筛选的步骤。
 
+<p align="center">
+  <img src="docs/images/demo-fill-command.png" width="560" alt="准星指向橡木楼梯，在 /setblock 命令中一键填入 minecraft:oak_stairs[half=top]">
+</p>
+
 ## 依赖
 
 | 依赖 | 版本 | 必需性 |
@@ -36,6 +40,10 @@ Minecraft 1.20.1 / Fabric 仅客户端模组。准星指向方块或实体时，
 ## 配置
 
 在 ModMenu 模组列表中进入 IDFiller 配置页，或在聊天框输入 `/idfiller`。
+
+| ModMenu 入口 | 通用设置 | 按键设置 |
+|---|---|---|
+| <img src="docs/images/config-entry-modmenu.png" width="260" alt="ModMenu 中的 IDFiller 条目与配置按钮"> | <img src="docs/images/config-general.png" width="260" alt="通用设置页：各功能开关"> | <img src="docs/images/config-keybinds.png" width="260" alt="按键设置页：填充 ID 与状态的组合键"> |
 
 | 配置项 | 默认值 | 说明 |
 |---|---|---|
