@@ -28,18 +28,10 @@ fabricApi {
 }
 
 repositories {
-    // Add repositories to retrieve artifacts from in here.
-    // You should only use this when depending on other mods because
-    // Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-    // See https://docs.gradle.org/current/userguide/declaring_repositories.html
-    // for more information about repositories.
     maven {
         name = "Modrinth"
         url = "https://api.modrinth.com/maven"
     }
-    // Maven Central 直连 403，用阿里云镜像。
-    // 仓库名与 loom 内部 findByName 探测保持一致（MavenRepo / MavenCentralLWJGL），
-    // 让 loom 跳过添加直连 repo.maven.apache.org 的仓库（包括强制 org.lwjgl 走 Central 的 exclusiveContent）。
     maven {
         name = "MavenRepo"
         url = "https://maven.aliyun.com/repository/public/"
@@ -51,14 +43,13 @@ repositories {
 }
 
 dependencies {
-    // To change the versions see the gradle.properties file
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
     modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
-    modImplementation "maven.modrinth:cloth-config:11.1.136+fabric"
+    modImplementation "maven.modrinth:cloth-config:11.0.99+fabric"
     modImplementation "maven.modrinth:modmenu:7.2.2"
 }
 

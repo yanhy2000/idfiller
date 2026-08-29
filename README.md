@@ -4,6 +4,16 @@
 
 Minecraft 1.20.1 / Fabric 仅客户端模组。准星指向方块或实体时，在聊天框内通过快捷键一键填入其完整 ID 与方块状态，可直接用于 `/setblock`、`/fill` 等命令，免去 F3+I 复制后手动筛选的步骤。
 
+## 依赖
+
+| 依赖 | 版本 | 必需性 |
+|---|---|---|
+| **Minecraft Java Edition** | 1.20.1 | 必需 |
+| Fabric Loader | ≥ 0.16.10 | 必需 |
+| Fabric API | 与当前MC小版本对应的任意版本 | 必需 |
+| Cloth Config | ≥ 11.0.99 | 必需（配置界面） |
+| Mod Menu | ≥ 7.2.2 | 可选，提供配置页入口（未安装可用 `/idfiller`） |
+
 ## 功能
 
 ### ID / 状态填充
@@ -45,15 +55,6 @@ Minecraft 1.20.1 / Fabric 仅客户端模组。准星指向方块或实体时，
 接着按 Ctrl+Y  →  /setblock ~ ~ ~ minecraft:stone_brick_stairs[facing=north,half=top]
 ```
 
-## 依赖
-
-| 依赖 | 版本 | 必需性 |
-|---|---|---|
-| Fabric Loader | ≥ 0.16.10 | 必需 |
-| Fabric API | 任意（1.20.1 对应版本） | 必需 |
-| Cloth Config | ≥ 11.0.0 | 必需 |
-| Mod Menu | 7.x | 可选，提供配置页入口（未安装可用 `/idfiller`） |
-
 ## 构建
 
 ```bash
@@ -65,4 +66,4 @@ Gradle 仓库已配置国内镜像（阿里云 / 腾讯）与 Modrinth maven；l
 
 ## 许可
 
-本项目采用专有许可（All Rights Reserved），详见 [LICENSE.txt](LICENSE.txt)。
+本项目采用**MIT**许可，详见 [LICENSE.txt](LICENSE.txt)。
